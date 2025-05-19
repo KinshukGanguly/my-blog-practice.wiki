@@ -1,4 +1,3 @@
-```markdown
 Installation
 Welcome to the my-blog-practice repository! This page guides you on how to clone the repository to your local machine and get started.
 Cloning the Repository
